@@ -8,10 +8,10 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
   <!-- Google Stitch Fonts: Manrope & Plus Jakarta Sans -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  
+  
+  
+  
 
   <!-- Tailwind CSS Engine -->
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
@@ -41,14 +41,14 @@
 
   <style>
     body {
-      font-family: 'Plus Jakarta Sans', sans-serif !important;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif !important;
       background-color: #f8faf3 !important;
-      background: #f8faf3 !important;
+      background: linear-gradient(155deg, #f8faf3 0%, #f4f6ef 50%, #f9f5f0 100%) !important;
       color: #191c18 !important;
       overflow-x: hidden !important;
     }
     h1, h2, h3, h4, .font-headline {
-      font-family: 'Manrope', sans-serif !important;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif !important;
     }
     .glass-pill {
       background: rgba(248, 250, 243, 0.7) !important;
@@ -320,6 +320,28 @@
     </div>
 
 
+
+  
+    <!-- 8. Auftragsverarbeiter & Technische Dienstleister gem. Art. 28 DSGVO -->
+    <div class="mt-8 p-6 rounded-3xl bg-white border border-[#c5c8be]/40 shadow-xs space-y-4">
+      <h2 class="text-base font-bold text-[#191c18] font-headline flex items-center gap-2">
+        <span>8. Auftragsverarbeiter &amp; Technische Dienstleister (Art. 28 DSGVO)</span>
+      </h2>
+      <p class="text-xs text-[#444841] leading-relaxed">
+        Zur Erbringung unserer SaaS-Dienste setzen wir sorgfältig ausgewählte und gem. Art. 28 DSGVO vertraglich gebundene technische Dienstleister ein:
+      </p>
+      <ul class="text-xs text-[#444841] space-y-2 list-disc pl-5">
+        <li>
+          <strong>Google Gemini AI API (Google Cloud Ireland Ltd.):</strong> Automatisierte, KI-gestützte Dokumenten- und Belegextraktion (Rechnungsbeträge, Daten, Zählerstände). Die Verarbeitung erfolgt ausschließlich flüchtig über zustandslose API-Endpunkte ohne Speicherung (Zero Data Retention) und ohne Verwendung der Kundendaten zu Modell-Trainingszwecken (Art. 6 Abs. 1 lit. b und f DSGVO).
+        </li>
+        <li>
+          <strong>CARTO &amp; OpenStreetMap Foundation:</strong> Geokodierung von Liegenschaftsadressen und Einblendung von Mietspiegel-Marktdaten zur Liegenschaftsverwaltung. Es werden lediglich Adresskoordinaten ohne Personenbezug übertragen.
+        </li>
+        <li>
+          <strong>MinIO S3 Object Storage:</strong> Verschlüsselte und revisionssichere Ablage aller hochgeladenen Dokumente, Mietverträge und Belege mit strikter Mandantentrennung auf Servern innerhalb der Europäischen Union.
+        </li>
+      </ul>
+    </div>
 
   </main>
   <!-- Footer -->
