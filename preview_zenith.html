@@ -364,19 +364,15 @@
       <!-- Stitch Zenith Green Gradient: flush from top to bottom edge of the header -->
       <div class="absolute left-0 top-0 bottom-0 w-64 sm:w-80 bg-gradient-to-r from-[rgba(217,231,205,0.45)] via-[rgba(231,233,226,0.2)] to-transparent pointer-events-none rounded-l-full"></div>
 
-      <!-- Brand Logo with TRANSPARENT background and transparent SVG house fill -->
-      <a href="#" class="relative z-10 flex items-center gap-2.5 px-1.5 py-0.5 rounded-full group transition-transform hover:opacity-95">
-        <div class="w-8 h-8 rounded-full bg-transparent flex items-center justify-center text-[#55624d] shrink-0 group-hover:scale-105 transition-transform">
-          <svg viewBox="0 0 100 100" fill="none" class="w-5 h-5">
-            <path d="M50 9 L15 38.5 C13.5 39.8 13 41.4 13 43.2 L13 85 C13 89.4 16.6 93 21 93 L79 93 C83.4 93 87 89.4 87 85 L87 43.2 C87 41.4 86.5 39.8 85 38.5 L50 9 Z" fill="none" stroke="#55624d" stroke-width="4.5" stroke-linejoin="round"/>
-            <path d="M27 40 L50 21 L73 40" stroke="#55624d" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.45"/>
-            <path d="M71 18 L71 27" stroke="#55624d" stroke-width="3.5" stroke-linecap="round"/>
-            <text x="50" y="72" text-anchor="middle" fill="#55624d" font-family="'Manrope', sans-serif" font-size="32" font-weight="800" letter-spacing="-0.8">IX</text>
-          </svg>
-        </div>
-        <span class="font-headline text-lg sm:text-xl font-bold tracking-tight bg-gradient-to-r from-[#2d3529] via-[#434f3c] to-[#55624d] bg-clip-text text-transparent">
-          ImmoXus
-        </span>
+      <!-- Brand Logo -->
+      <a href="#" class="relative z-10 flex items-center px-2 py-1 rounded-full group transition-opacity hover:opacity-90">
+        <img
+          src="images/immoxus-logo-horizontal.svg"
+          alt="ImmoXus"
+          width="88"
+          height="16"
+          class="h-3.5 sm:h-4 w-auto block shrink-0 transition-transform group-hover:scale-[1.02]"
+        />
       </a>
 
       <!-- Desktop Nav -->
@@ -456,33 +452,14 @@
     >
       <div>
         <div class="flex items-center justify-between pb-4 border-b border-slate-100">
-          <div class="flex items-center gap-2.5">
-            <div class="w-8 h-8 relative flex items-center justify-center shrink-0">
-              <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full drop-shadow-2xs">
-                <path
-                  d="M50 9 L15 38.5 C13.5 39.8 13 41.4 13 43.2 L13 85 C13 89.4 16.6 93 21 93 L79 93 C83.4 93 87 89.4 87 85 L87 43.2 C87 41.4 86.5 39.8 85 38.5 L50 9 Z"
-                  fill="#ffffff"
-                  stroke="#55624d"
-                  stroke-width="3.5"
-                  stroke-linejoin="round"
-                />
-                <text
-                  x="50"
-                  y="72"
-                  text-anchor="middle"
-                  fill="#55624d"
-                  font-family="system-ui, -apple-system, sans-serif"
-                  font-size="31"
-                  font-weight="900"
-                  letter-spacing="-0.8"
-                >
-                  IX
-                </text>
-              </svg>
-            </div>
-            <span class="text-lg font-bold tracking-tight text-slate-900">
-              Immo<span class="text-[#55624d] font-bold">Xus</span>
-            </span>
+          <div class="flex items-center">
+            <img
+              src="images/immoxus-logo-horizontal.svg"
+              alt="ImmoXus"
+              width="77"
+              height="14"
+              class="h-3.5 w-auto block shrink-0"
+            />
           </div>
           <button
             type="button"
@@ -2216,58 +2193,14 @@
         
         <!-- Column 1: ImmoXus Overview -->
         <div class="space-y-3">
-          <div class="flex items-center gap-2.5">
-            <div class="w-8 h-8 relative flex items-center justify-center shrink-0">
-              <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full drop-shadow-xs">
-                <defs>
-                  <linearGradient id="footer-house-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#98a68e" />
-                <stop offset="45%" stop-color="#55624d" />
-                <stop offset="100%" stop-color="#3d4737" />
-              </linearGradient>
-                  <linearGradient id="footer-house-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#ffffff" />
-                <stop offset="100%" stop-color="#f2f4ed" />
-              </linearGradient>
-                  
-                </defs>
-                <path
-                  d="M50 9 L15 38.5 C13.5 39.8 13 41.4 13 43.2 L13 85 C13 89.4 16.6 93 21 93 L79 93 C83.4 93 87 89.4 87 85 L87 43.2 C87 41.4 86.5 39.8 85 38.5 L50 9 Z"
-                  fill="url(#footer-house-bg)"
-                  stroke="url(#footer-house-stroke)"
-                  stroke-width="3.5"
-                  stroke-linejoin="round"
-                />
-                <path
-                  d="M27 40 L50 21 L73 40"
-                  stroke="url(#footer-house-stroke)"
-                  stroke-width="1.5"
-                  stroke-linecap="round"
-                  stroke-opacity="0.45"
-                />
-                <path
-                  d="M71 18 L71 27"
-                  stroke="url(#footer-house-stroke)"
-                  stroke-width="2.5"
-                  stroke-linecap="round"
-                />
-                <text
-                  x="50"
-                  y="72"
-                  text-anchor="middle"
-                  fill="#55624d"
-                  font-family="system-ui, -apple-system, sans-serif"
-                  font-size="31"
-                  font-weight="900"
-                  letter-spacing="-0.8"
-                >
-                  IX
-                </text>
-              </svg>
-            </div>
-            <span class="text-base font-bold text-slate-900">
-              Immo<span class="text-[#55624d] font-bold">Xus</span>
-            </span>
+          <div class="flex items-center">
+            <img
+              src="images/immoxus-logo-horizontal.svg"
+              alt="ImmoXus"
+              width="88"
+              height="16"
+              class="h-3.5 sm:h-4 w-auto block shrink-0"
+            />
           </div>
           <p class="text-[11px] leading-relaxed">
             Die moderne Liegenschafts- und Vermögensverwaltung für private Vermieter, Eigentümergemeinschaften und Immobilieninvestoren.
